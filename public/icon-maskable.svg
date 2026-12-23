@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1c2a1e"/>
+      <stop offset="55%" stop-color="#2e4226"/>
+      <stop offset="100%" stop-color="#5d4c23"/>
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="46%" r="36%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="55%" stop-color="#d97706" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="field" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c4942b"/>
+      <stop offset="100%" stop-color="#59401a"/>
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed solid background for maskable safe-zone compliance -->
+  <rect width="512" height="512" fill="url(#sky)"/>
+  <!-- Essential artwork scaled to central 74% safe zone -->
+  <g transform="translate(66, 66) scale(0.742)">
+    <circle cx="256" cy="238" r="175" fill="url(#sun)"/>
+    <circle cx="256" cy="242" r="88" fill="#f59e0b"/>
+    <path d="M20 315 Q140 265 260 295 T492 280 L492 465 L20 465 Z" fill="url(#field)"/>
+    <path d="M20 355 Q170 325 320 355 T492 340 L492 465 L20 465 Z" fill="#325027"/>
+    <ellipse cx="256" cy="396" rx="142" ry="30" fill="#2c6f85"/>
+    <ellipse cx="256" cy="394" rx="88" ry="11" fill="#f59e0b" opacity="0.45"/>
+    <g transform="translate(150, 198)">
+      <rect x="18" y="34" width="96" height="44" rx="8" fill="#facc15" stroke="#1c1917" stroke-width="5"/>
+      <rect x="108" y="6" width="66" height="68" rx="8" fill="#facc15" stroke="#1c1917" stroke-width="5"/>
+      <rect x="118" y="16" width="44" height="32" rx="4" fill="#1e293b"/>
+      <rect x="78" y="4" width="12" height="34" rx="3" fill="#292524"/>
+      <rect x="172" y="54" width="32" height="24" rx="4" fill="#eab308" stroke="#1c1917" stroke-width="4"/>
+      <circle cx="58" cy="96" r="36" fill="#1c1917"/>
+      <circle cx="58" cy="96" r="20" fill="#eab308"/>
+      <circle cx="58" cy="96" r="8" fill="#1c1917"/>
+      <circle cx="164" cy="96" r="36" fill="#1c1917"/>
+      <circle cx="164" cy="96" r="20" fill="#eab308"/>
+      <circle cx="164" cy="96" r="8" fill="#1c1917"/>
+    </g>
+    <text x="256" y="468" text-anchor="middle" font-family="sans-serif" font-weight="900" font-size="68" letter-spacing="4" fill="#fef3c7">STAV 3D</text>
+  </g>
+</svg>

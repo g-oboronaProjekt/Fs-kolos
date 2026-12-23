@@ -1,0 +1,12 @@
+{
+  "appId": "ua.stav3d.game",
+  "appName": "STAV 3D",
+  "webDir": "dist",
+  "android": {
+    "backgroundColor": "#0c0a09",
+    "allowMixedContent": false
+  },
+  "server": {
+    "androidScheme": "https"
+  }
+}

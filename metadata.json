@@ -1,0 +1,6 @@
+{
+  "name": "STAV 3D",
+  "description": "Реалістичний 3D-симулятор сільського життя, фермерства та ремонту техніки в українському селі (Карпівська громада).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
